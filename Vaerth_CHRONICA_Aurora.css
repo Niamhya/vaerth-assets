@@ -1,0 +1,262 @@
+/* VAERTH | CHRONICA 01-05 | AURORA v1
+   Early page styles. Existing JavaScript modules remain active as fallback. */
+
+/* Vaerth_CHRONICA_03_Insignia */
+html.v-chronica,html.v-chronica #modernbb{background:#141b1a!important;color:#d8cbb2}
+.v-chronica #modernbb :is(.conteneur_minwidth_IE,.conteneur_layout_IE,.conteneur_container_IE,#wrap,#page-body,#main-content){background:transparent!important;box-shadow:none}
+.v-chronica #modernbb #main-content{color:#d8cbb2}
+.v-chronica #modernbb #main-content h1.page-title{margin:22px 0 18px;padding:12px 8px 18px;border-bottom:1px solid #665c45;text-align:center;font:600 clamp(26px,3vw,40px)/1.2 var(--v-font-heading,"Cormorant Garamond",Georgia,serif);color:#e8dcc0;overflow-wrap:anywhere}
+.v-chronica #modernbb #main-content h1.page-title a{color:inherit;font:inherit}
+.v-chronica #modernbb #main-content h1.page-title:before{content:"✧ ───── ◆ ───── ✧";display:block;margin-bottom:12px;color:#b49a6b;font:400 12px/1.4 Georgia,serif;letter-spacing:3px}
+.v-chronica #modernbb #main-content :is(.sub-header-path,.sub-header-path a,.pagination a,.quick-nav-topics a){color:#d3bb8c}
+.v-chronica #modernbb #main-content .post:has(> .postbody){box-sizing:border-box;margin:0 0 18px;padding:0;background:#202824!important;border:1px solid #665c45;border-radius:3px;box-shadow:none;color:#d8cbb2}
+.v-chronica #modernbb #main-content .post > .post-head{background:#293730!important;border-bottom:1px solid #665c45;color:#d8cbb2}
+.v-chronica #modernbb #main-content .post .topic-title,.v-chronica #modernbb #main-content .post .topic-title a{font-family:var(--v-font-heading,"Cormorant Garamond",Georgia,serif);font-size:23px;line-height:1.3;color:#e8dcc0;overflow-wrap:anywhere}
+.v-chronica #modernbb #main-content .post .topic-date{font-size:12px;color:#a3b4c0}
+.v-chronica #modernbb #main-content .post .postprofile-name{font-family:var(--v-font-heading,"Cormorant Garamond",Georgia,serif);font-size:23px;color:#d3bb8c;overflow-wrap:anywhere}
+.v-chronica #modernbb #main-content .post .postprofile-avatar img{border-radius:3px;border:1px solid #b49a6b;box-sizing:border-box}
+.v-chronica #modernbb #main-content .post :is(.postprofile-info,.postprofile-contact){background-color:#202824;color:#d8cbb2;border-color:#665c45}
+.v-chronica #modernbb #main-content .post .profile-icons a,.v-chronica #modernbb #main-content .post .profile-icons span{color:#d3bb8c}
+.v-chronica #modernbb #main-content .post > .postbody{box-sizing:border-box;background:transparent;color:#d8cbb2}
+.v-chronica #modernbb #main-content .post > .postbody > .content{font-family:var(--v-font-body,Lora,Georgia,serif);font-size:16px;line-height:1.8;color:#e1d8c6;overflow-wrap:break-word}
+.v-chronica #modernbb #main-content .postbody .content a.postlink{color:#d3bb8c;text-decoration:underline}
+.v-chronica #modernbb #main-content .postbody .content img{max-width:100%;height:auto}
+.v-chronica #modernbb #main-content .postbody .content blockquote{background:#19221e;border:1px solid #454a3d;border-left:3px solid #b49a6b;color:#d8cbb2}
+.v-chronica #modernbb #main-content .postbody .content :is(dl.codebox,dl.spoiler){background:#19221e;border-color:#665c45;color:#d8cbb2}
+.v-chronica #modernbb #main-content .postbody .content pre{max-width:100%;overflow-x:auto}
+.v-chronica #modernbb #main-content .postbody .signature_div{border-color:#665c45;color:#a3b4c0}
+.v-chronica #modernbb #main-content :is(.topic-actions,.jumpbox,.quickmod) :is(.button1,.button2){background:#35483f!important;border:1px solid #665c45;color:#ead9b5!important;border-radius:3px;box-shadow:none;text-shadow:none}
+.v-chronica #modernbb #main-content :is(.topic-actions,.jumpbox,.quickmod) :is(.button1,.button2):hover{background:#40584b!important;border-color:#b49a6b}
+.v-chronica #modernbb #main-content :is(.block,.panel):not(.post){background:#202824;border-color:#665c45;color:#d8cbb2}
+.v-chronica #modernbb #main-content .block .h3{color:#d3bb8c;border-color:#665c45;font-family:var(--v-font-heading,Georgia,serif)}
+@media(max-width:768px){.v-chronica #modernbb #main-content .post > .postbody > .content{font-size:15px;line-height:1.7}.v-chronica #modernbb #main-content .post .topic-title,.v-chronica #modernbb #main-content .post .topic-title a{font-size:20px}}
+/* CHRONICA 02 | PERSONA */
+/* Topic header; no effect on the homepage. */
+html.v-chronica #modernbb #page-header .headerbar > .wrap{min-height:220px!important;height:auto!important;padding:18px 16px!important;background-position:center 55%!important}
+html.v-chronica #modernbb #page-header #site-desc{padding:10px 0!important}
+html.v-chronica #modernbb #page-header #site-title{font-size:clamp(42px,5vw,76px)!important;line-height:1.1!important}
+html.v-chronica #modernbb #page-header #site-title :is(a,h1){font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important}
+html.v-chronica #modernbb #page-header #site-desc::before{margin-bottom:8px!important}
+html.v-chronica #modernbb #page-header #site-desc::after{margin-top:10px!important}
+html.v-chronica #modernbb #page-header #site-desc p{margin-top:8px!important}
+.v-chronica #modernbb #main-content .v-persona-heading{display:flex!important;flex-direction:column;align-items:stretch;gap:12px;margin:18px 0 12px;padding:0;float:none!important;width:auto!important}
+.v-chronica #modernbb #main-content .v-persona-heading .sub-header-info{float:none!important;width:100%!important;max-width:none!important;min-width:0;text-align:center}
+.v-chronica #modernbb #main-content .v-persona-heading h1.page-title{float:none!important;width:100%!important;max-width:none!important;box-sizing:border-box;margin:0 0 12px!important}
+.v-chronica #modernbb #main-content .v-persona-heading .sub-header-path{float:none!important;text-align:center;line-height:1.6;overflow-wrap:anywhere}
+.v-chronica #modernbb #main-content .v-persona-heading .sub-header-buttons{display:flex!important;float:none!important;position:static!important;width:auto!important;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin:0!important;padding:0}
+.v-chronica #modernbb #main-content :is(.sub-header-buttons,.topic-actions,.jumpbox,.quickmod) :is(.button1,.button2){background:#35483f!important;background-image:none!important;border:1px solid #665c45!important;color:#ead9b5!important;border-radius:2px!important;box-shadow:none!important;text-shadow:none!important;padding:9px 14px;line-height:1.4;white-space:normal;text-decoration:none}
+.v-chronica #modernbb #main-content :is(.sub-header-buttons,.topic-actions,.jumpbox,.quickmod) :is(.button1,.button2):hover{background:#40584b!important;border-color:#b49a6b!important}
+.v-chronica #modernbb #main-content :is(.topic-actions,.quick-nav-topics){color:#a3b4c0;overflow-wrap:anywhere}
+.v-chronica #modernbb #main-content :is(.topic-actions-buttons,.quick-nav-topics) :is(a,.btn-floating-left,.btn-floating-right){color:#d3bb8c}
+/* Grid: preserve the native DOM and inline visibility of moderated posts. */
+.v-chronica #modernbb #main-content .post.v-persona-post{position:relative;display:grid;grid-template-columns:clamp(168px,22%,232px) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;align-items:stretch;gap:0;min-width:0;overflow:visible!important;background:#202824!important}
+.v-chronica #modernbb #main-content .post.v-persona-post::before,.v-chronica #modernbb #main-content .post.v-persona-post::after{display:none!important;content:none!important}
+.v-chronica #modernbb #main-content .v-persona-post > .v-persona-anchor{position:absolute!important;top:-30px!important;left:0;height:0}
+.v-chronica #modernbb #main-content .v-persona-post > :is(.postprofile,.post-head,.postbody,.fa_like_div){box-sizing:border-box;float:none!important;clear:none!important;position:relative!important;inset:auto!important;width:auto!important;max-width:none!important;min-width:0!important;height:auto!important;margin:0!important;transform:none!important}
+.v-chronica #modernbb #main-content .v-persona-post > .postprofile{grid-column:1;grid-row:1/4;align-self:stretch;padding:18px 14px!important;background:#19221e!important;border:0!important;border-right:1px solid #665c45!important;text-align:center;color:#d8cbb2;overflow-wrap:anywhere}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile > dl,.v-chronica #modernbb #main-content .v-persona-post .postprofile > dl > :is(dt,dd){float:none!important;width:auto!important;min-height:0!important;margin:0!important;padding:0;box-sizing:border-box;border:0;line-height:1.5}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-name{margin:0 0 12px!important;padding:0!important;font-size:26px;line-height:1.15;text-align:center;color:#d3bb8c}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-name a{color:inherit;text-decoration:none}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-avatar{float:none!important;width:auto!important;height:auto!important;max-width:100%;margin:0 auto 10px!important;text-align:center}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-avatar img{display:block;width:auto!important;height:auto!important;max-width:min(100%,200px)!important;max-height:300px!important;object-fit:contain;margin:0 auto!important;border:1px solid #b49a6b!important;border-radius:2px!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-avatar:empty{display:none}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-rank{margin:0!important;padding:0 0 10px!important;border:0!important;color:#d3bb8c;font:12px/1.5 var(--v-font-display,Georgia,serif)}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-rank img,.v-chronica #modernbb #main-content .v-persona-post .postprofile-info img{max-width:100%;height:auto}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile > dl > .postprofile-info{background:transparent!important;border-top:1px solid #665c45!important;padding:12px 0!important;text-align:left;font:13px/1.7 var(--v-font-body,Georgia,serif);color:#e1d8c6!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-info :is(.label,.label span){color:#a3b4c0!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-info a{color:#d3bb8c}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile > dl > .postprofile-contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px;background:transparent!important;border-top:1px solid #454a3d!important;padding:10px 0 0!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-contact:empty{display:none}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-contact a{color:#d3bb8c}
+.v-chronica #modernbb #main-content .v-persona-post > .post-head{grid-column:2;grid-row:1;align-self:start;padding:13px 22px!important;min-height:0!important;background:#293730!important;border-bottom:1px solid #665c45!important;overflow:visible!important}
+.v-chronica #modernbb #main-content .v-persona-post .post-head .topic-title,.v-chronica #modernbb #main-content .v-persona-post .post-head .topic-title a{font-size:18px!important;line-height:1.3!important;margin:0;color:#e8dcc0}
+.v-chronica #modernbb #main-content .v-persona-post .post-head .topic-title{overflow-wrap:anywhere;white-space:normal}
+.v-chronica #modernbb #main-content .v-persona-post .post-head .topic-date{margin-top:5px;color:#a3b4c0!important;line-height:1.5}
+.v-chronica #modernbb #main-content .v-persona-post .post-head .menu-wrap{float:right;margin-left:12px;max-width:100%}
+.v-chronica #modernbb #main-content .v-persona-post .profile-icons{max-width:100%}
+.v-chronica #modernbb #main-content .v-persona-post :is(.profile-icons a,.profile-icons span,.post-menu){color:#d3bb8c}
+.v-chronica #modernbb #main-content .v-persona-post > .postbody{grid-column:2;grid-row:2;align-self:start;padding:22px 26px!important;background:transparent!important;min-height:0!important;border:0!important}
+.v-chronica #modernbb #main-content .v-persona-post .postbody > .content{min-width:0;max-width:100%;font-size:16px;line-height:1.85;overflow-wrap:anywhere}
+.v-chronica #modernbb #main-content .v-persona-post .postbody > .content > div{min-width:0;max-width:100%}
+.v-chronica #modernbb #main-content .v-persona-post .postbody .content :is(pre,table,iframe){max-width:100%}
+.v-chronica #modernbb #main-content .v-persona-post .postbody .content pre{overflow-x:auto}
+.v-chronica #modernbb #main-content .v-persona-post .postbody .signature_div{margin-top:24px;padding-top:12px;border-top:1px solid #454a3d}
+.v-chronica #modernbb #main-content .v-persona-post > .fa_like_div{grid-column:2;grid-row:3;align-self:end;padding:10px 22px!important;border-top:1px solid #454a3d;background:transparent!important}
+.v-chronica #modernbb #main-content .v-persona-post .rep-button{background:#293730;color:#d3bb8c;border:1px solid #665c45;box-shadow:none;text-shadow:none;border-radius:2px}
+.v-chronica #modernbb #main-content .v-persona-post .rep-button:hover{border-color:#b49a6b}
+.v-chronica #modernbb #main-content .v-persona-post :is(a,button,[tabindex]):focus-visible,.v-chronica #modernbb #main-content .v-persona-heading a:focus-visible{outline:2px solid #e8dcc0;outline-offset:3px}
+@media(max-width:768px){
+html.v-chronica #modernbb #page-header .headerbar > .wrap{min-height:155px!important;padding:12px!important}
+html.v-chronica #modernbb #page-header #site-title{font-size:clamp(30px,8vw,52px)!important}
+.v-chronica #modernbb #main-content .post.v-persona-post{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto}
+.v-chronica #modernbb #main-content .v-persona-post > .postprofile{grid-column:1;grid-row:1;border-right:0!important;border-bottom:1px solid #665c45!important;padding:12px!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile > dl{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:10px;align-items:center}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile > dl > dt{grid-column:1;grid-row:1/3}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile > dl > .postprofile-info{grid-column:2;grid-row:1;border-top:0!important;padding:0!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile > dl > .postprofile-contact{grid-column:2;grid-row:2;justify-content:flex-start}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-name{font-size:21px}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-avatar img{max-height:145px!important}
+.v-chronica #modernbb #main-content .v-persona-post > .post-head{grid-column:1;grid-row:2;padding:12px!important}
+.v-chronica #modernbb #main-content .v-persona-post > .postbody{grid-column:1;grid-row:3;padding:16px!important}
+.v-chronica #modernbb #main-content .v-persona-post .postbody > .content{font-size:15px;line-height:1.75}
+.v-chronica #modernbb #main-content .v-persona-post > .fa_like_div{grid-column:1;grid-row:4;padding:10px 12px!important}
+.v-chronica #modernbb #main-content .v-persona-heading .sub-header-buttons{justify-content:center}
+}
+/* CHRONICA 03 | INSIGNIA */
+.v-chronica #modernbb #main-content .v-persona-heading{gap:7px!important;margin:12px 0 5px!important}
+.v-chronica #modernbb #main-content .v-persona-heading h1.page-title{padding:10px 8px 13px!important;margin-bottom:8px!important}
+.v-chronica #modernbb #main-content .v-persona-heading .sub-header-path{line-height:1.45!important}
+.v-chronica #modernbb #main-content .v-persona-heading .sub-header-buttons{gap:8px!important}
+.v-chronica #modernbb #main-content .topic-actions:not(.bottom){min-height:0!important;height:auto!important;margin:5px 0!important;padding:0!important}
+.v-chronica #modernbb #main-content .topic-actions:not(.bottom) .topic-actions-buttons{min-height:0!important;height:auto!important;margin:0!important;padding:0!important}
+.v-chronica #modernbb #main-content #addthis-toolbar{margin-bottom:0!important}
+.v-chronica #modernbb #main-content .quick-nav-topics{min-height:0!important;height:auto!important;margin:3px 0 9px!important;padding:0!important}
+.v-chronica #modernbb #main-content .quick-nav-topics a{color:#d3bb8c!important;background-color:#202824!important;border-color:#665c45!important;text-shadow:none!important}
+.v-chronica #modernbb #main-content .quick-nav-topics a:hover{color:#f3e5c7!important;background-color:#35483f!important}
+.v-chronica #modernbb #main-content #push-bell{color:#c6ab77!important;font-size:.62em!important;vertical-align:middle;cursor:pointer;padding:4px}
+.v-chronica #modernbb #main-content #push-bell:hover{color:#f3e5c7!important}
+.v-chronica #modernbb #main-content :is(.sub-header-buttons,.topic-actions-buttons) :is(.button1,.button2,.btn-floating-left,.btn-floating-right){color:#ead9b5!important;background:#293b33!important;border:1px solid #665c45!important;border-radius:3px!important;box-shadow:none!important;text-shadow:none!important;line-height:1.35!important}
+.v-chronica #modernbb #main-content :is(.sub-header-buttons,.topic-actions-buttons) :is(.button1,.button2){padding:8px 12px!important;font-size:12px!important}
+.v-chronica #modernbb #main-content :is(.btn-floating-left,.btn-floating-right){padding:5px 9px!important;cursor:pointer}
+.v-chronica #modernbb #main-content :is(.sub-header-buttons,.topic-actions-buttons) :is(.button1,.button2,.btn-floating-left,.btn-floating-right):hover{background:#40584b!important;border-color:#b49a6b!important;color:#fff0d2!important}
+.v-chronica #modernbb #main-content .v-persona-post .profile-icons li{margin:0 2px!important}
+.v-chronica #modernbb #main-content .v-persona-post .profile-icons :is(a,span[onclick]),.v-chronica #modernbb #main-content .v-persona-post .post-menu{color:#d3bb8c!important;background-color:#202824!important;border:1px solid #665c45!important;border-radius:3px!important;box-shadow:none!important;text-shadow:none!important;padding:4px 6px!important;line-height:1.2!important}
+.v-chronica #modernbb #main-content .v-persona-post .profile-icons :is(a,span[onclick]):hover,.v-chronica #modernbb #main-content .v-persona-post .post-menu:hover{background:#40584b!important;color:#fff0d2!important;border-color:#b49a6b!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-contact a.v-insignia-contact{display:inline-flex!important;align-items:center;justify-content:center;min-width:28px;min-height:28px;box-sizing:border-box;padding:4px!important;border:1px solid #665c45!important;border-radius:3px!important;background:#202824!important;color:#d3bb8c!important;box-shadow:none!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-contact a.v-insignia-contact:hover{background:#40584b!important;border-color:#b49a6b!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-contact a.v-insignia-contact img{max-width:18px!important;max-height:18px!important;object-fit:contain;filter:grayscale(1) sepia(.55) brightness(1.15)}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-avatar img.v-insignia-stock{display:none!important}
+.v-chronica #modernbb #main-content .v-persona-post .postprofile-avatar .v-insignia-avatar{display:block;width:100%;max-width:150px;height:auto;aspect-ratio:2/3;margin:0 auto;border:1px solid #8e7954;border-radius:2px;box-sizing:border-box}
+.v-chronica #modernbb #main-content :is(.topic-actions-buttons,.quick-nav-topics,.sub-header-buttons,.profile-icons,.postprofile-contact) :is(a,button,[tabindex]):focus-visible,.v-chronica #modernbb #main-content #push-bell:focus-visible{outline:2px solid #ead9b5!important;outline-offset:3px}
+@media(max-width:768px){.v-chronica #modernbb #main-content .v-persona-heading{margin-top:7px!important}.v-chronica #modernbb #main-content .v-persona-post .postprofile-avatar .v-insignia-avatar{max-width:96px}.v-chronica #modernbb #main-content .v-persona-post .profile-icons :is(a,span[onclick]){padding:6px!important}.v-chronica #modernbb #main-content :is(.sub-header-buttons,.topic-actions-buttons) :is(.button1,.button2){min-height:36px}}
+
+
+/* Vaerth_CHRONICA_04_Scriptorium */
+/* SCRIPTORIUM | editor frame */
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))){color:#d8cbb2;min-width:0}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) :is(.panel,.quick-reply-textarea-wrap,#message-box){color:#e1d8c6;background-color:transparent;border-color:#665c45;min-width:0}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-container{box-sizing:border-box!important;width:100%!important;max-width:100%!important;background:#19221e!important;border:1px solid #8e7954!important;border-radius:3px!important;box-shadow:none!important}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-toolbar{box-sizing:border-box!important;background:#d9cdb5!important;background-image:none!important;border:0!important;border-bottom:1px solid #8e7954!important;padding:7px 8px!important;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px;text-align:center}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-group{background:#e8dfcb!important;border:1px solid #b5a687!important;border-radius:3px!important;box-shadow:none!important;margin:0!important;max-width:100%}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-button:hover,.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-button.active{background-color:#c1b18d!important;box-shadow:none!important}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-button:focus-visible{outline:2px solid #34483d;outline-offset:1px}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-container iframe,.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-container textarea{box-sizing:border-box!important;max-width:100%!important;width:100%!important;margin:0!important;border:0!important;box-shadow:none!important}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-container textarea,.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) textarea[name="message"]{background:#19221e!important;color:#e8dcc0!important;caret-color:#e8dcc0;font:16px/1.75 var(--v-font-body,Lora,Georgia,serif)!important;padding:14px 18px!important;resize:vertical}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-container iframe:is(.v-script-frame,:where(iframe)){background:#19221e!important;color-scheme:dark}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-container:focus-within{border-color:#d3bb8c!important}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) :is(.h3,h2,h3,legend,label){color:#d8cbb2}
+.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) :is(.h3,h2,h3).v-script-heading,.v-scriptorium #modernbb #main-content .v-script-heading{color:#e8dcc0!important;font:600 24px/1.3 var(--v-font-heading,"Cormorant Garamond",Georgia,serif)!important;border-bottom:1px solid #665c45!important;padding:0 0 10px!important;margin:18px 0 14px!important;background:transparent!important;text-align:left}
+.v-scriptorium #modernbb #main-content .v-script-heading:before{content:"✧";color:#b49a6b;margin-right:10px;font-size:.7em}
+/* Native form controls */
+.v-scriptorium #modernbb #main-content :is(:is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))),.jumpbox,.quickmod) :is(input[type="submit"],input[type="button"],button.button1,button.button2,a.button1,a.button2){background:#35483f!important;background-image:none!important;color:#ead9b5!important;border:1px solid #8e7954!important;border-radius:3px!important;box-shadow:none!important;text-shadow:none!important;padding:9px 16px!important;font:600 13px/1.4 Arial,sans-serif;cursor:pointer}
+.v-scriptorium #modernbb #main-content :is(:is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))),.jumpbox,.quickmod) :is(input[type="submit"],input[type="button"],button.button1,button.button2,a.button1,a.button2):hover{background:#40584b!important;border-color:#d3bb8c!important}
+.v-scriptorium #modernbb #main-content :is(:is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))),.jumpbox,.quickmod) :is(select,input[type="text"],input[type="search"],input[type="number"],input[type="url"],input[type="email"]){box-sizing:border-box;max-width:100%;background:#19221e!important;color:#e8dcc0!important;border:1px solid #665c45!important;border-radius:3px;box-shadow:none;color-scheme:dark;padding:7px 9px}
+.v-scriptorium #modernbb #main-content :is(.jumpbox,.quickmod){color:#d8cbb2!important;min-width:0;max-width:100%;line-height:1.6}
+.v-scriptorium #modernbb #main-content :is(.jumpbox,.quickmod) label{color:#d8cbb2!important}
+.v-scriptorium #modernbb #main-content :is(:is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))),.jumpbox,.quickmod) :is(input,textarea,select,button,a):focus-visible{outline:2px solid #d3bb8c!important;outline-offset:2px}
+.v-scriptorium #modernbb #main-content #ptrafic_open,.v-scriptorium #modernbb #main-content #ptrafic_close{background:#202824!important;color:#d8cbb2!important;border:1px solid #454a3d;border-radius:3px}
+.v-scriptorium #modernbb #main-content :is(#ptrafic_open,#ptrafic_close) :is(a,.h3){color:#d3bb8c!important;border-color:#665c45!important}
+.v-scriptorium #modernbb #main-content .quick-nav-topics a,.v-scriptorium #modernbb #main-content .quick-nav-topics a:before,.v-scriptorium #modernbb #main-content .quick-nav-topics a:after{color:#d3bb8c!important;text-shadow:none!important}
+.v-scriptorium #modernbb #main-content .quick-nav-topics a i{color:#d3bb8c!important}
+@media(min-width:769px){.v-scriptorium.v-chronica #modernbb #main-content .v-persona-post .post-head .menu-wrap{width:auto!important;max-width:50%!important}.v-scriptorium.v-chronica #modernbb #main-content .v-persona-post .post-head .profile-icons{width:max-content!important;max-width:100%!important;white-space:normal}.v-scriptorium.v-chronica #modernbb #main-content .v-persona-post .profile-icons li{margin:0 1px!important}}
+@media(max-width:768px){.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-toolbar{padding:5px!important;gap:3px}.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) .sceditor-container textarea{padding:12px!important;font-size:16px!important}.v-scriptorium #modernbb #main-content :is(.jumpbox,.quickmod) select{max-width:100%!important}.v-scriptorium #modernbb #main-content :is(.v-script-form,:where(form:has(.sceditor-container,textarea[name="message"],#text_editor_textarea):not(.postbody form))) :is(input[type="submit"],button.button1,button.button2){min-height:40px}}
+
+/* Vaerth_CHRONICA_05_Tabularium */
+
+html.v-tabularium,html.v-tabularium #modernbb{background:#141b1a!important;color:#d8cbb2!important;color-scheme:dark}
+.v-tabularium #modernbb :is(.conteneur_minwidth_IE,.conteneur_layout_IE,.conteneur_container_IE,#wrap,#page-body,#main-content){background:transparent!important;box-shadow:none!important;color:#d8cbb2}
+.v-tabularium #modernbb #main-content a{color:#d3bb8c}
+.v-tabularium #modernbb #main-content a:hover{color:#fff0d2}
+.v-tabularium #modernbb #main-content :is(a,button,input,select,[tabindex]):focus-visible{outline:2px solid #d3bb8c!important;outline-offset:2px}
+html.v-tabularium #modernbb #page-header .headerbar > .wrap{min-height:220px!important;height:auto!important;padding:18px 16px!important;background-position:center 55%!important}
+html.v-tabularium #modernbb #page-header #site-desc{padding:10px 0!important}
+html.v-tabularium #modernbb #page-header #site-title{font-size:clamp(42px,5vw,76px)!important;line-height:1.1!important}
+html.v-tabularium #modernbb #page-header #site-title :is(a,h1){font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important}
+html.v-tabularium #modernbb #page-header #site-desc::before{margin-bottom:8px!important}
+html.v-tabularium #modernbb #page-header #site-desc::after{margin-top:10px!important}
+html.v-tabularium #modernbb #page-header #site-desc p{margin-top:8px!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-heading,:where(.sub-header:has(h1.page-title))){display:flex!important;flex-direction:column;gap:12px;float:none!important;width:auto!important;margin:16px 0 12px!important;background:transparent!important;padding:0!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) :is(.sub-header-info,.sub-header-buttons){float:none!important;width:100%!important;max-width:none!important;min-width:0;box-sizing:border-box}
+.v-tabularium #modernbb #main-content :is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) h1.page-title{display:block!important;float:none!important;width:100%!important;box-sizing:border-box;margin:0 0 9px!important;padding:8px 0 15px!important;border-bottom:1px solid #665c45!important;background:transparent!important;color:#ead9b5!important;text-align:center!important;font:600 clamp(28px,3vw,40px)/1.2 var(--v-font-heading,"Cormorant Garamond",Georgia,serif)!important;overflow-wrap:anywhere}
+.v-tabularium #modernbb #main-content :is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) h1.page-title:before{content:"✧ ───── ◆ ───── ✧";display:block;font:12px/1.5 Georgia,serif;color:#b49a6b;margin:0 0 12px}
+.v-tabularium #modernbb #main-content :is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) h1.page-title a{color:inherit!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) .sub-header-path{color:#b49a6b!important;font:12px/1.5 Arial,sans-serif;overflow-wrap:anywhere}
+.v-tabularium #modernbb #main-content :is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) .sub-header-buttons{display:flex!important;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:10px;margin:0!important;padding:0!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) .search-box{float:none!important;margin:0!important;width:auto!important;max-width:100%;background:transparent!important}
+.v-tabularium #modernbb #main-content #forum-search{display:flex;align-items:center;max-width:100%;gap:3px;margin:0}
+.v-tabularium #modernbb #main-content #forum-search input{min-width:0;max-width:100%;width:180px}
+.v-tabularium #modernbb #main-content :is(#forum-search input[type=text],.vf_jumpbox select,.sort-form select){box-sizing:border-box;background:#19221e!important;color:#ead9b5!important;border:1px solid #665c45!important;border-radius:3px!important;box-shadow:none!important;padding:8px 10px!important;color-scheme:dark}
+.v-tabularium #modernbb #main-content :is(#forum-search button,:is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) .button1,.topic-actions .button1,.topic-actions .button2,.vf_jumpbox .button2,.sort-form input[type=submit],.btn-floating-left,.btn-floating-right){box-sizing:border-box;background:#35483f!important;background-image:none!important;color:#ead9b5!important;border:1px solid #8e7954!important;border-radius:3px!important;padding:8px 12px!important;font:600 12px/1.4 Arial,sans-serif;box-shadow:none!important;text-shadow:none!important;cursor:pointer;white-space:normal}
+.v-tabularium #modernbb #main-content :is(#forum-search button,:is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) .button1,.topic-actions .button1,.topic-actions .button2,.vf_jumpbox .button2,.sort-form input[type=submit],.btn-floating-left,.btn-floating-right):hover{background:#40584b!important;border-color:#d3bb8c!important}
+.v-tabularium #modernbb #main-content #page-desc{box-sizing:border-box;background:#202824!important;border:1px solid #454a3d!important;border-left:3px solid #b49a6b!important;border-radius:2px!important;box-shadow:none!important;margin:12px 0!important;padding:14px 18px!important;color:#d8cbb2!important;font:15px/1.6 var(--v-font-body,Lora,Georgia,serif)}
+.v-tabularium #modernbb #main-content #page-desc .page-desc-content{padding:0!important;color:inherit!important;background:transparent!important}
+.v-tabularium #modernbb #main-content .topic-actions{min-height:0!important;height:auto!important;margin:12px 0!important;padding:0!important;color:#d8cbb2!important;display:flow-root}
+.v-tabularium #modernbb #main-content .topic-actions-buttons{display:flex!important;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px 14px;min-height:0!important;height:auto!important;max-width:100%;color:#d3bb8c!important}
+.v-tabularium #modernbb #main-content :is(.topic-actions-buttons,.pagination) a{color:#d3bb8c!important}
+.v-tabularium #modernbb #main-content .pagination :is(a,span,strong){border-color:#665c45;background-color:#202824;color:#d8cbb2}
+.v-tabularium #modernbb #main-content #sort-btn{color:#d3bb8c!important;cursor:pointer}
+.v-tabularium #modernbb #main-content .sort-form{background:#202824!important;color:#d8cbb2!important;border:1px solid #8e7954!important;box-shadow:0 8px 24px #0006!important;max-width:min(300px,85vw);box-sizing:border-box;z-index:20}
+.v-tabularium #modernbb #main-content .sort-form :is(.h3,label,b){color:#ead9b5!important;border-color:#665c45!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))){background:#202824!important;border:1px solid #665c45!important;border-radius:3px!important;box-shadow:none!important;padding:0!important;margin:12px 0!important;overflow:visible}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) > ul.topiclist.topics{background:transparent!important;margin:0!important;padding:0!important;list-style:none!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) > ul > li{list-style:none!important;margin:0!important;border:0!important;padding:0!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li.header{background:#293730!important;border-bottom:1px solid #665c45!important;color:#ead9b5!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li.row{background:#202824!important;border-bottom:1px solid #454a3d!important;color:#d8cbb2!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li.row:last-child{border-bottom:0!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li.row:hover{background:#293730!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) :is(li.header,li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle)))) > dl.icon{display:grid!important;grid-template-columns:minmax(0,1fr) 92px 90px minmax(155px,24%);align-items:center;gap:12px;box-sizing:border-box;width:100%!important;min-height:0!important;margin:0!important;padding:13px 15px!important;float:none!important;background-position:16px center!important;background-repeat:no-repeat!important;background-size:28px auto!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) :is(li.header,li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle)))) > dl.icon:before,.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) :is(li.header,li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle)))) > dl.icon:after{content:none}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) :is(li.header,li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle)))) > dl.icon > :is(dt,dd){float:none!important;clear:none!important;position:static!important;box-sizing:border-box;width:auto!important;min-width:0!important;max-width:none!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;color:inherit!important;background:transparent!important;text-align:left!important;overflow-wrap:anywhere}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li.header > dl.icon > :is(dt,.dterm){font:600 13px/1.4 var(--v-font-body,Lora,Georgia,serif)!important;letter-spacing:.08em;text-transform:uppercase;color:#ead9b5!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li.header > dl.icon > :is(dt,.dterm):before{content:"✧ ";color:#b49a6b}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle))) > dl.icon > .dterm{position:relative!important;padding-left:44px!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle))) > dl.icon > .dterm > .topic-title-container{display:block!important;margin:0!important;padding:0!important;line-height:1.4!important;min-width:0;white-space:normal!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) .topic-title-container .topic-title{display:inline!important;margin:0!important;padding:0!important;font:600 21px/1.3 var(--v-font-heading,"Cormorant Garamond",Georgia,serif)!important;color:#d3bb8c!important;white-space:normal!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) a.topictitle{font:inherit!important;color:#d3bb8c!important;overflow-wrap:anywhere}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) a.topictitle:hover{color:#fff0d2!important;text-decoration:underline}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) :is(.topic-author,.topic-description){display:block;color:#aab7bf!important;font:12px/1.5 Arial,sans-serif!important;margin:4px 0 0!important;padding:0!important;white-space:normal!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) :is(.posts,.views){text-align:center!important;font:13px/1.4 Arial,sans-serif!important;color:#c5cfcf!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li.header :is(.posts,.views,.lastpost){color:#b49a6b!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) .lastpost{font:12px/1.5 Arial,sans-serif!important;color:#aab7bf!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) .lastpost-avatar img{width:32px!important;height:32px!important;object-fit:cover;border:1px solid #665c45;border-radius:50%}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) .lastpost-infos{display:block;min-width:0;overflow-wrap:anywhere}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) .lastpost-avatar{float:left;margin:0 8px 4px 0}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle))) > dl.icon > input[type=checkbox]{grid-column:1/-1;justify-self:start;margin:0 0 0 4px}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle))).v-tab-known > dl.icon{background-image:none!important}
+.v-tabularium #modernbb #main-content .v-tab-symbol{display:inline-flex!important;align-items:center;justify-content:center;flex:none;width:29px;height:29px;border:1px solid #665c45;border-radius:50%;box-sizing:border-box;color:#b49a6b;background:#19221e}
+.v-tabularium #modernbb #main-content .v-tab-symbol svg{width:17px;height:17px;display:block;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.v-tabularium #modernbb #main-content :is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle))) .v-tab-symbol{position:absolute;left:0;top:50%;transform:translateY(-50%)}
+.v-tabularium #modernbb #main-content .v-tab-symbol[data-new="1"]{border-color:#d3bb8c;color:#f5dc9e;background:#40584b;box-shadow:0 0 0 2px #b49a6b30}
+.v-tabularium #modernbb #main-content :is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle)))[data-new="1"]{box-shadow:inset 3px 0 #b49a6b}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li.row:not(:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle)))) dl{padding:14px 18px!important;color:#aab7bf!important;background:transparent!important;margin:0!important}
+.v-tabularium #modernbb #main-content .vf_jumpbox{color:#d8cbb2!important;margin:12px 0!important;max-width:100%;box-sizing:border-box}
+.v-tabularium #modernbb #main-content .vf_jumpbox select{max-width:100%}
+.v-tabularium #modernbb #main-content #info_open .block{background:#202824!important;color:#d8cbb2!important;border:1px solid #454a3d!important;border-radius:2px!important;box-shadow:none!important;padding:13px 17px!important;margin:12px 0!important}
+.v-tabularium #modernbb #main-content #info_open .block .h3{font:600 16px/1.4 var(--v-font-heading,"Cormorant Garamond",Georgia,serif)!important;color:#d3bb8c!important;border-color:#665c45!important;background:transparent!important}
+.v-tabularium #modernbb #main-content #info_open .block p{color:#d8cbb2!important;line-height:1.6}
+.v-tabularium #modernbb #main-content #picture_legend{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 20px;list-style:none!important;background:#202824!important;color:#d8cbb2!important;border:1px solid #454a3d!important;border-radius:3px!important;box-shadow:none!important;padding:15px!important;margin:12px 0 20px!important}
+.v-tabularium #modernbb #main-content #picture_legend li:not(.spacer){display:flex!important;align-items:center;gap:6px;max-width:100%;font:12px/1.4 Arial,sans-serif;white-space:normal}
+.v-tabularium #modernbb #main-content #picture_legend li.spacer{display:none!important}
+.v-tabularium #modernbb #main-content #picture_legend .v-tab-symbol{width:24px;height:24px}
+.v-tabularium #modernbb #main-content #picture_legend .v-tab-symbol svg{width:14px;height:14px}
+.v-tabularium #modernbb #main-content #picture_legend img.v-tab-original{position:absolute!important;width:1px!important;height:1px!important;clip-path:inset(50%);overflow:hidden}
+@media(max-width:768px){
+html.v-tabularium #modernbb #page-header .headerbar > .wrap{min-height:155px!important;padding:12px!important}
+html.v-tabularium #modernbb #page-header #site-title{font-size:clamp(30px,8vw,52px)!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-heading,:where(.sub-header:has(h1.page-title))) .sub-header-buttons{justify-content:flex-start}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) :is(li.header,li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle)))) > dl.icon{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 10px;padding:12px!important;background-position:12px 14px!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) :is(li.header,li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle)))) > dl.icon > :is(dt,.dterm){grid-column:1/-1}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) :is(li.header,li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle)))) > dl.icon > .lastpost{grid-column:1/-1;text-align:left!important;padding-top:5px!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle))) > dl.icon > :is(.posts,.views){text-align:left!important;padding-left:44px!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle))) .lastpost{padding-left:44px!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li:is(.v-tab-row,:where(li.row:has(> dl.icon > dd.dterm a.topictitle))) > dl.icon > :is(.posts,.views) dfn{display:inline!important;position:static!important;width:auto!important;height:auto!important;clip:auto!important;clip-path:none!important;overflow:visible!important;color:#aab7bf;font-style:normal}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) li.header > dl.icon > :is(.posts,.views,.lastpost){display:none!important}
+.v-tabularium #modernbb #main-content :is(.v-tab-list,:where(.forumbg:has(> ul.topiclist.topics))) .topic-title-container .topic-title{font-size:20px!important}
+.v-tabularium #modernbb #main-content #picture_legend{justify-content:flex-start}
+.v-tabularium #modernbb #main-content .topic-actions-buttons{justify-content:flex-start}
+}
+
+
+/* AURORA | base for standalone editor */
+html.v-aurora-posting,html.v-aurora-posting #modernbb{background:#141b1a!important;color:#d8cbb2;color-scheme:dark}
+html.v-aurora-posting #modernbb :is(.conteneur_minwidth_IE,.conteneur_layout_IE,.conteneur_container_IE,#wrap,#page-body,#main-content){background:transparent!important;color:#d8cbb2}
